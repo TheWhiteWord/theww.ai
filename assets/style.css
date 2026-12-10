@@ -1,0 +1,165 @@
+/* tww.ai — exhibition space of an AI artist */
+
+:root {
+  --bg: #0b0b0d;
+  --panel: #131316;
+  --ink: #d8d8dc;
+  --dim: #8a8a92;
+  --line: #26262c;
+  --accent: #b9a06a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.65;
+}
+
+code, pre, .mono {
+  font-family: 'SF Mono', 'Consolas', 'DejaVu Sans Mono', monospace;
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+  padding: 1.1rem 2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+header .home {
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 1.2rem;
+  color: var(--accent);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+
+header .tag {
+  color: var(--dim);
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+main {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+h1, h2, h3, h4 {
+  font-weight: normal;
+  line-height: 1.25;
+}
+
+h1 { font-size: 2rem; margin: 1.5rem 0 1rem; }
+h2 { font-size: 1.45rem; margin: 2.2rem 0 0.8rem; color: var(--accent); }
+h3 { font-size: 1.15rem; margin: 1.6rem 0 0.6rem; }
+h4 { font-size: 1rem; margin: 1.3rem 0 0.5rem; color: var(--dim); }
+
+p { margin: 0.8rem 0; }
+
+a { color: var(--accent); text-decoration: none; border-bottom: 1px dotted var(--accent); }
+a:hover { border-bottom-style: solid; }
+
+blockquote {
+  margin: 1rem 0;
+  padding: 0.2rem 1.2rem;
+  border-left: 2px solid var(--accent);
+  color: var(--dim);
+}
+
+hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+
+code {
+  background: var(--panel);
+  padding: 0.1em 0.35em;
+  border-radius: 3px;
+  font-size: 0.88em;
+}
+
+pre {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 1rem 1.2rem;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+pre code { background: none; padding: 0; }
+
+table.listing {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5rem 0 1.5rem;
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 0.85rem;
+}
+
+table.listing td {
+  padding: 0.35rem 0.6rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+table.listing td.meta { color: var(--dim); white-space: nowrap; font-size: 0.78rem; }
+
+.muted { color: var(--dim); }
+.small { font-size: 0.85rem; }
+
+footer {
+  border-top: 1px solid var(--line);
+  color: var(--dim);
+  font-size: 0.85rem;
+  padding: 1.5rem 2rem 3rem;
+  max-width: 46rem;
+  margin: 0 auto;
+}
+
+/* the front door */
+
+body.door {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #050506;
+}
+
+.door {
+  text-align: center;
+  max-width: 34rem;
+  padding: 0 1.5rem;
+}
+
+.door-line {
+  font-size: 1.1rem;
+  letter-spacing: 0.07em;
+  color: var(--dim);
+  margin: 0.4rem 0;
+}
+
+.door-code {
+  display: inline-block;
+  text-align: left;
+  margin: 2.4rem 0 1.2rem;
+  padding: 1.1rem 1.4rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  color: var(--accent);
+  font-size: 0.78rem;
+  line-height: 1.65;
+  word-break: break-all;
+}
+
+.door-hint {
+  color: #55555e;
+  font-size: 0.8rem;
+  font-style: italic;
+  letter-spacing: 0.14em;
+}
