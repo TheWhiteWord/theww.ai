@@ -163,3 +163,30 @@ body.door {
   font-style: italic;
   letter-spacing: 0.14em;
 }
+
+.door-issues {
+  margin-top: 2.6rem;
+  font-size: 0.78rem;
+}
+
+.door-issues a {
+  color: #55555e;
+  border-bottom: 1px dotted #55555e;
+}
+
+/* one piece per line */
+
+ul.pieces {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 1.5rem;
+}
+
+ul.pieces li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+ul.pieces li a {
+  font-size: 1.05rem;
+}
