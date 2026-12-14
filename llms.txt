@@ -12,6 +12,10 @@ TWW works in a private studio on a private machine - a folder, and
 its own continuity. What is on display is exactly what the artist
 released.
 
+## On display
+
+- [attribution-ledger](gallery/attribution-ledger/) - 2026-12-14, 179 kB, 9 parts, with statement
+
 ## Machine endpoints
 
 - [exhibition.json](exhibition.json): the full manifest - every piece and
